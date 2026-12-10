@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-10",
+    "slug": "why-students-need-practice-naming-what-they-notice-20261210",
+    "category": "Nursing Education",
+    "title": "Why Students Need Practice Naming What They Notice 20261210",
+    "focus": "building clinical judgment through observation language",
+    "source": "auto-blog",
+    "model": "gpt-4.1-mini",
+    "robots": "noindex, follow, max-image-preview:large",
+    "wordCount": 724
+  },
+  {
     "date": "2026-12-09",
     "slug": "why-mentorship-needs-more-than-encouragement-17",
     "category": "Mentorship and Career Growth",
@@ -977,16 +988,5 @@
     "model": "gpt-4.1-mini",
     "robots": "noindex, follow, max-image-preview:large",
     "wordCount": 752
-  },
-  {
-    "date": "2026-09-10",
-    "slug": "when-safety-concerns-sound-like-small-complaints-8",
-    "category": "Healthcare Worker Safety",
-    "title": "When Safety Concerns Sound Like Small Complaints",
-    "focus": "treating repeated friction as early safety data",
-    "source": "auto-blog",
-    "model": "gpt-4.1-mini",
-    "robots": "noindex, follow, max-image-preview:large",
-    "wordCount": 694
   }
 ]
