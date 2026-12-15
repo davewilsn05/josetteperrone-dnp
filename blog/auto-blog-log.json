@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-15",
+    "slug": "what-high-acuity-teams-need-before-the-room-gets-loud-19",
+    "category": "Emergency and Trauma Nursing",
+    "title": "What High-Acuity Teams Need Before the Room Gets Loud",
+    "focus": "preparing roles language and attention before escalation",
+    "source": "auto-blog",
+    "model": "gpt-4.1-mini",
+    "robots": "noindex, follow, max-image-preview:large",
+    "wordCount": 721
+  },
+  {
     "date": "2026-12-14",
     "slug": "why-clear-requests-protect-clinical-teams-20261214",
     "category": "Clinical Communication",
@@ -977,16 +988,5 @@
     "model": "gpt-4.1-mini",
     "robots": "noindex, follow, max-image-preview:large",
     "wordCount": 740
-  },
-  {
-    "date": "2026-09-15",
-    "slug": "why-recovery-cannot-be-left-to-the-drive-home-20260915",
-    "category": "Burnout and Resilience",
-    "title": "Why Recovery Cannot Be Left to the Drive Home 20260915",
-    "focus": "making decompression part of the work system",
-    "source": "auto-blog",
-    "model": "gpt-4.1-mini",
-    "robots": "noindex, follow, max-image-preview:large",
-    "wordCount": 769
   }
 ]
