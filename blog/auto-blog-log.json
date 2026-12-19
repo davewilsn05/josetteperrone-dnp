@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-19",
+    "slug": "when-advocacy-begins-as-a-clarifying-question-14",
+    "category": "Patient Advocacy",
+    "title": "When Advocacy Begins as a Clarifying Question",
+    "focus": "using questions to make patient needs visible",
+    "source": "auto-blog",
+    "model": "gpt-4.1-mini",
+    "robots": "noindex, follow, max-image-preview:large",
+    "wordCount": 795
+  },
+  {
     "date": "2026-12-18",
     "slug": "why-students-need-practice-naming-what-they-notice-18",
     "category": "Nursing Education",
@@ -977,16 +988,5 @@
     "model": "gpt-4.1-mini",
     "robots": "noindex, follow, max-image-preview:large",
     "wordCount": 755
-  },
-  {
-    "date": "2026-09-19",
-    "slug": "why-mentorship-needs-more-than-encouragement-8",
-    "category": "Mentorship and Career Growth",
-    "title": "Why Mentorship Needs More Than Encouragement",
-    "focus": "turning support into specific professional growth",
-    "source": "auto-blog",
-    "model": "gpt-4.1-mini",
-    "robots": "noindex, follow, max-image-preview:large",
-    "wordCount": 785
   }
 ]
