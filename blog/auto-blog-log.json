@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-22",
+    "slug": "why-clear-requests-protect-clinical-teams-20261222",
+    "category": "Clinical Communication",
+    "title": "Why Clear Requests Protect Clinical Teams 20261222",
+    "focus": "making needs visible before confusion grows",
+    "source": "auto-blog",
+    "model": "gpt-4.1-mini",
+    "robots": "noindex, follow, max-image-preview:large",
+    "wordCount": 781
+  },
+  {
     "date": "2026-12-21",
     "slug": "why-recovery-cannot-be-left-to-the-drive-home-20261221",
     "category": "Burnout and Resilience",
@@ -977,16 +988,5 @@
     "model": "gpt-4.1-mini",
     "robots": "noindex, follow, max-image-preview:large",
     "wordCount": 803
-  },
-  {
-    "date": "2026-09-22",
-    "slug": "why-advanced-practice-still-needs-nursing-roots-20260922",
-    "category": "Advanced Practice Nursing",
-    "title": "Why Advanced Practice Still Needs Nursing Roots 20260922",
-    "focus": "carrying bedside perspective into broader responsibility",
-    "source": "auto-blog",
-    "model": "gpt-4.1-mini",
-    "robots": "noindex, follow, max-image-preview:large",
-    "wordCount": 679
   }
 ]
